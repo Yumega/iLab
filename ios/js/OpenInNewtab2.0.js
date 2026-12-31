@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         在新标签页打开链接2.0
-// @version      26.5.13
+// @version      26.5.14
 // @description  所有链接在新标签页打开（平衡版）
 // @author       Max
 // @match        https://*.google.com/*
+// @match        https://*.gov.cn/*
+// @match        https://*.whats-on-netflix.com/*
 // @match        https://selfh.st/*
 // @grant        none
 // @run-at       document-start
