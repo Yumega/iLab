@@ -1,36 +1,28 @@
+视频全屏显示
+https://www.icloud.com/shortcuts/edb66c2c642344e0ba0c5342d48f940f
+
 编辑图片
 https://www.icloud.com/shortcuts/876e16e3357a4826b02fc58404af5a5c
 
 linkding 
 https://www.icloud.com/shortcuts/9f99f1710407406cac977f866f479f45
-Bolt下载
-https://www.icloud.com/shortcuts/e936200f376f46919d31995c19db3557
+
+coBolt下载
+https://www.icloud.com/shortcuts/50c8a5c5388246f2b1e345aeeb7511a9
+
+https://www.icloud.com/shortcuts/50c8a5c5388246f2b1e345aeeb7511a9
 
 发送文件至wendav
 https://www.icloud.com/shortcuts/bb2fbfb0e7d6475daa81c75ec2fa9345
 
-分享至电脑
-https://www.icloud.com/shortcuts/5d4c2001d98344a8a0798ab05456382e
-
 发至电脑
-https://www.icloud.com/shortcuts/38b4622cc8444a3fb5b24a1cd7b794cf
-https://www.icloud.com/shortcuts/5d4c2001d98344a8a0798ab05456382e
+https://www.icloud.com/shortcuts/9f0fd5ab51754afe91350d50ee06e099
 
 复至手机
-https://www.icloud.com/shortcuts/e936200f376f46919d31995c19db3557
-（新版）https://www.icloud.com/shortcuts/f965e60bab054b098ba6a2e1491f4a7c
+https://www.icloud.com/shortcuts/9f0fd5ab51754afe91350d50ee06e099
 
-ios18 复至手机
-https://www.icloud.com/shortcuts/ff865b2a35a349eda6b3b4ea42e49eb0
-
-clipboard共享到电脑
-https://www.icloud.com/shortcuts/aefffbca096c4e06b13e97c6b4238e19
-
-clipboard复制到手机
-https://www.icloud.com/shortcuts/8dcfee3a05cb4fd3a258363c58ad0dfb
-
-复制到手机
-https://www.icloud.com/shortcuts/e936200f376f46919d31995c19db3557
+发送到U 盘
+https://www.icloud.com/shortcuts/a88e80da14f349d3a6c26714248c10df
 
 发送alist文件在aria2下载
 https://www.icloud.com/shortcuts/93dbd66fb49a40878b4eca17fa53a3a6
@@ -43,17 +35,9 @@ https://www.icloud.com/shortcuts/a243d3522b294e1a987ea745b386928c
 
 Metube视频下载
 https://www.icloud.com/shortcuts/49a17ece680c46729c105456329520d3
+
 metube全
 https://www.icloud.com/shortcuts/4f4c933314a842a0a2b393faf9421ae7
-
-电视直播
-https://www.icloud.com/shortcuts/4f33cccaa9ac4aa6b6573d7ea0e69174
-
-YouTube音频下载
-https://www.icloud.com/shortcuts/6567afbfaf3a4714834b4f7cc69f85e3
-
-在MUsi播放YouTube
-https://www.icloud.com/shortcuts/1912a36bbf584d008c45030c08af2438
 
 下载正在播放的视频
 https://www.icloud.com/shortcuts/d15fdf59ec0f47b5b64c3fe852a4e1fc
